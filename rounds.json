@@ -1,5 +1,135 @@
 [
   {
+    "started": "2026-12-31T13:38:24Z",
+    "duration": 344,
+    "steps": [
+      {
+        "name": "bump",
+        "status": "ok",
+        "duration": 57,
+        "packages": [
+          {
+            "name": "exiftool",
+            "version": "13.72",
+            "arch": "-",
+            "status": "nomatch",
+            "buildtime": 0,
+            "reason": "Repology project exiftool maps to exiftool, which is no recipe or package set in sauzeros: map it to the recipe in the auto-bump name switch (internal/hokuto/pkgdev.go)"
+          },
+          {
+            "name": "python-sabctools",
+            "version": "10.7.0-1",
+            "arch": "x86_64",
+            "status": "failed",
+            "buildtime": 2,
+            "reason": "build failed: exit status 1",
+            "log": "logs/python-sabctools-10.7.0-1.txt.gz"
+          },
+          {
+            "name": "man-pages",
+            "version": "6.21.1-1",
+            "arch": "x86_64",
+            "status": "success",
+            "buildtime": 16,
+            "log": "logs/man-pages-6.21.1-1.txt.gz"
+          },
+          {
+            "name": "flex",
+            "version": "2.7.28-1",
+            "arch": "x86_64",
+            "status": "success",
+            "buildtime": 19,
+            "log": "logs/flex-2.7.28-1.txt.gz"
+          },
+          {
+            "name": "python-pikepdf",
+            "version": "10.21.0-1",
+            "arch": "x86_64",
+            "status": "success",
+            "buildtime": 22,
+            "log": "logs/python-pikepdf-10.21.0-1.txt.gz"
+          },
+          {
+            "name": "python-sabctools",
+            "version": "10.7.0-1",
+            "arch": "x86_64",
+            "status": "blacklisted",
+            "buildtime": 0,
+            "reason": "its build failed; skipped until its version or revision changes"
+          }
+        ]
+      },
+      {
+        "name": "rebuild",
+        "status": "ok",
+        "duration": 259,
+        "packages": [
+          {
+            "name": "gtkmm3",
+            "version": "3.24.11-2",
+            "arch": "x86_64",
+            "status": "success",
+            "buildtime": 74,
+            "log": "logs/gtkmm3-3.24.11-2.txt.gz"
+          },
+          {
+            "name": "fontforge",
+            "version": "20251009-4",
+            "arch": "x86_64",
+            "status": "success",
+            "buildtime": 64,
+            "log": "logs/fontforge-20251009-4.txt.gz"
+          },
+          {
+            "name": "obs-studio",
+            "version": "33.1.0-1",
+            "arch": "x86_64",
+            "status": "success",
+            "buildtime": 203,
+            "log": "logs/obs-studio-33.1.0-1.txt.gz"
+          }
+        ]
+      },
+      {
+        "name": "cross-sync -system",
+        "status": "ok",
+        "duration": 1
+      },
+      {
+        "name": "cross-sync",
+        "status": "ok",
+        "duration": 16,
+        "packages": [
+          {
+            "name": "man-pages",
+            "version": "6.21.1-1",
+            "arch": "aarch64",
+            "status": "success",
+            "buildtime": 9,
+            "log": "logs/man-pages-6.21.1-1-aarch64.txt.gz"
+          },
+          {
+            "name": "hokuto",
+            "version": "0.4.50-12",
+            "arch": "aarch64",
+            "status": "success",
+            "buildtime": 12,
+            "log": "logs/hokuto-0.4.50-12-aarch64.txt.gz"
+          },
+          {
+            "name": "flex",
+            "version": "2.7.28-1",
+            "arch": "aarch64",
+            "status": "success",
+            "buildtime": 14,
+            "log": "logs/flex-2.7.28-1-aarch64.txt.gz"
+          }
+        ]
+      }
+    ],
+    "cleanup": "removed 7 leftover item(s)"
+  },
+  {
     "started": "2026-12-31T04:49:11Z",
     "duration": 47,
     "steps": [
@@ -23213,37 +23343,6 @@
             "log": "logs/python-filelock-4.2.2-1-aarch64.txt.gz"
           }
         ]
-      }
-    ],
-    "cleanup": "removed 0 leftover item(s)"
-  },
-  {
-    "started": "2026-10-18T08:21:18Z",
-    "duration": 0,
-    "steps": [
-      {
-        "name": "bump",
-        "status": "failed",
-        "exit": 1,
-        "duration": 0
-      },
-      {
-        "name": "rebuild",
-        "status": "failed",
-        "exit": 1,
-        "duration": 0
-      },
-      {
-        "name": "cross-sync -system",
-        "status": "failed",
-        "exit": 1,
-        "duration": 0
-      },
-      {
-        "name": "cross-sync",
-        "status": "failed",
-        "exit": 1,
-        "duration": 0
       }
     ],
     "cleanup": "removed 0 leftover item(s)"
