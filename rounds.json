@@ -1,5 +1,83 @@
 [
   {
+    "started": "2027-01-01T12:20:05Z",
+    "duration": 153,
+    "steps": [
+      {
+        "name": "bump",
+        "status": "ok",
+        "duration": 108,
+        "packages": [
+          {
+            "name": "exo",
+            "version": "4.21.1-1",
+            "arch": "x86_64",
+            "status": "success",
+            "buildtime": 13,
+            "log": "logs/exo-4.21.1-1.txt.gz"
+          },
+          {
+            "name": "smartmontools",
+            "version": "8.0-1",
+            "arch": "x86_64",
+            "status": "success",
+            "buildtime": 16,
+            "log": "logs/smartmontools-8.0-1.txt.gz"
+          },
+          {
+            "name": "libburn",
+            "version": "1.5.8-1",
+            "arch": "x86_64",
+            "status": "success",
+            "buildtime": 19,
+            "log": "logs/libburn-1.5.8-1.txt.gz"
+          },
+          {
+            "name": "libisofs",
+            "version": "1.5.8.2-1",
+            "arch": "x86_64",
+            "status": "success",
+            "buildtime": 21,
+            "log": "logs/libisofs-1.5.8.2-1.txt.gz"
+          },
+          {
+            "name": "xfburn",
+            "version": "0.8.1-1",
+            "arch": "x86_64",
+            "status": "success",
+            "buildtime": 9,
+            "log": "logs/xfburn-0.8.1-1.txt.gz"
+          }
+        ]
+      },
+      {
+        "name": "rebuild",
+        "status": "ok",
+        "duration": 17
+      },
+      {
+        "name": "cross-sync -system",
+        "status": "ok",
+        "duration": 27,
+        "packages": [
+          {
+            "name": "aarch64-exo",
+            "version": "4.21.1-1",
+            "arch": "aarch64",
+            "status": "success",
+            "buildtime": 7
+          }
+        ]
+      },
+      {
+        "name": "cross-sync",
+        "status": "ok",
+        "duration": 1
+      }
+    ],
+    "cleanup": "removed 0 leftover item(s)"
+  },
+  {
     "started": "2027-01-01T11:52:51Z",
     "duration": 435,
     "steps": [
@@ -23545,32 +23623,5 @@
       }
     ],
     "cleanup": "removed 0 leftover item(s)"
-  },
-  {
-    "started": "2026-10-19T04:34:38Z",
-    "duration": 20,
-    "steps": [
-      {
-        "name": "bump",
-        "status": "ok",
-        "duration": 0
-      },
-      {
-        "name": "rebuild",
-        "status": "ok",
-        "duration": 15
-      },
-      {
-        "name": "cross-sync -system",
-        "status": "ok",
-        "duration": 2
-      },
-      {
-        "name": "cross-sync",
-        "status": "ok",
-        "duration": 2
-      }
-    ],
-    "cleanup": "removed 1 leftover item(s)"
   }
 ]
