@@ -1,5 +1,126 @@
 [
   {
+    "started": "2027-01-02T04:39:49Z",
+    "duration": 444,
+    "steps": [
+      {
+        "name": "bump",
+        "status": "ok",
+        "duration": 215,
+        "packages": [
+          {
+            "name": "flex",
+            "version": "2.7.31-1",
+            "arch": "x86_64",
+            "status": "success",
+            "buildtime": 49,
+            "log": "logs/flex-2.7.31-1.txt.gz"
+          },
+          {
+            "name": "wireless-regdb",
+            "version": "2026.12.31-1",
+            "arch": "x86_64",
+            "status": "success",
+            "buildtime": 5,
+            "log": "logs/wireless-regdb-2026.12.31-1.txt.gz"
+          },
+          {
+            "name": "simdutf",
+            "version": "9.7.0-1",
+            "arch": "x86_64",
+            "status": "success",
+            "buildtime": 90,
+            "log": "logs/simdutf-9.7.0-1.txt.gz"
+          },
+          {
+            "name": "tesseract",
+            "version": "5.5.7-1",
+            "arch": "x86_64",
+            "status": "success",
+            "buildtime": 148,
+            "log": "logs/tesseract-5.5.7-1.txt.gz"
+          },
+          {
+            "name": "spirv-llvm-translator",
+            "version": "23.1.5-1",
+            "arch": "x86_64",
+            "status": "success",
+            "buildtime": 164,
+            "log": "logs/spirv-llvm-translator-23.1.5-1.txt.gz"
+          }
+        ]
+      },
+      {
+        "name": "rebuild",
+        "status": "ok",
+        "duration": 70,
+        "packages": [
+          {
+            "name": "vte3",
+            "version": "0.84.3-3",
+            "arch": "x86_64",
+            "status": "success",
+            "buildtime": 26,
+            "log": "logs/vte3-0.84.3-3.txt.gz"
+          }
+        ]
+      },
+      {
+        "name": "cross-sync -system",
+        "status": "ok",
+        "duration": 84,
+        "packages": [
+          {
+            "name": "aarch64-simdutf",
+            "version": "9.7.0-1",
+            "arch": "aarch64",
+            "status": "success",
+            "buildtime": 36
+          },
+          {
+            "name": "aarch64-vte3",
+            "version": "0.84.3-3",
+            "arch": "aarch64",
+            "status": "success",
+            "buildtime": 28
+          }
+        ]
+      },
+      {
+        "name": "cross-sync",
+        "status": "ok",
+        "duration": 75,
+        "packages": [
+          {
+            "name": "flex",
+            "version": "2.7.31-1",
+            "arch": "aarch64",
+            "status": "success",
+            "buildtime": 22,
+            "log": "logs/flex-2.7.31-1-aarch64.txt.gz"
+          },
+          {
+            "name": "vte3",
+            "version": "0.84.3-3",
+            "arch": "aarch64",
+            "status": "success",
+            "buildtime": 43,
+            "log": "logs/vte3-0.84.3-3-aarch64.txt.gz"
+          },
+          {
+            "name": "simdutf",
+            "version": "9.7.0-1",
+            "arch": "aarch64",
+            "status": "success",
+            "buildtime": 56,
+            "log": "logs/simdutf-9.7.0-1-aarch64.txt.gz"
+          }
+        ]
+      }
+    ],
+    "cleanup": "removed 0 leftover item(s)"
+  },
+  {
     "started": "2027-01-01T16:49:58Z",
     "duration": 37,
     "steps": [
@@ -23580,32 +23701,5 @@
       }
     ],
     "cleanup": "removed 0 leftover item(s)"
-  },
-  {
-    "started": "2026-10-19T14:12:55Z",
-    "duration": 31,
-    "steps": [
-      {
-        "name": "bump",
-        "status": "ok",
-        "duration": 1
-      },
-      {
-        "name": "rebuild",
-        "status": "ok",
-        "duration": 23
-      },
-      {
-        "name": "cross-sync -system",
-        "status": "ok",
-        "duration": 2
-      },
-      {
-        "name": "cross-sync",
-        "status": "ok",
-        "duration": 2
-      }
-    ],
-    "cleanup": "removed 4 leftover item(s)"
   }
 ]
